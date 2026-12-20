@@ -1,0 +1,6 @@
+{
+  "name": "My AI Assistant",
+  "description": "A bilingual English and Amharic AI personal assistant with voice, vision, PDF and file analysis, web search, and conversation history.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
